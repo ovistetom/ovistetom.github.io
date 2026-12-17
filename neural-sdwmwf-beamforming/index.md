@@ -27,3 +27,9 @@ Additionally, for +MWF models, we present audio samples filtered with different 
 | __GEVD+MWF__ <br>(μ = 1.0) | ![PNG](./audio/01474/GEVD+MWF_mu10_filtered_mixture.png) | <audio controls> <source src="./audio/01474/GEVD+MWF_mu10_filtered_mixture.mp3" type="audio/mpeg"> </audio> |
 | __GEVD+MWF__ <br>(μ = 0.1) | ![PNG](./audio/01474/GEVD+MWF_mu01_filtered_mixture.png) | <audio controls> <source src="./audio/01474/GEVD+MWF_mu01_filtered_mixture.mp3" type="audio/mpeg"> </audio> |
 | __GEVD+MWF__ <br>(μ = 5.0) | ![PNG](./audio/01474/GEVD+MWF_mu50_filtered_mixture.png) | <audio controls> <source src="./audio/01474/GEVD+MWF_mu50_filtered_mixture.mp3" type="audio/mpeg"> </audio> |
+
+## Auxiliary Investigations.
+
+Work in progress
+<center><img src="./images/gevl_estim.jpg" width="100%"></center>
+<center><img src="./images/gevl_oracle.jpg" width="100%"></center>
