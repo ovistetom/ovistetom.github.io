@@ -7,7 +7,7 @@ IEEE OJSP 2026 paper, [_Neural SDW-MWF Beamforming and GEVD Estimation for Contr
 The DNN architecture leveraged for these models is the FTJNF (see publication for more details).
 <center><img src="./images/modular.png" width="100%"></center>
 
-The code for this work is available here: [https://github.com/ovistetom/neural-scm-beamforming](https://github.com/ovistetom/neural-scm-beamforming).
+The code for this work is available here: [https://github.com/ovistetom/neural-sdwmwf-beamforming](https://github.com/ovistetom/neural-sdwmwf-beamforming).
 
 
 ## Audio Samples
